@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin-leads.php
+Disallow: /save-enquiry.php
+Disallow: /data/
+
+Sitemap: https://www.luckydeepconstruction.com/sitemap.xml
